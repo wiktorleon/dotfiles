@@ -1,0 +1,7 @@
+# Secrets
+*.secret
+*.key
+*credentials*
+
+# Cache
+.cache/
